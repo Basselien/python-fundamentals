@@ -1,0 +1,9 @@
+# employees.csv
+name,department,hours_worked,hourly_rate
+Davis,Sales,160,25
+Jasmine,Tech,175,40
+Okobolo,HR,150,30
+Smith,Sales,168,28
+Johnson,Tech,180,45
+Lisa,HR,abc,35
+,Sales,160,25

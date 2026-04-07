@@ -1,0 +1,8 @@
+product_id,product_name,category,cost_price
+P001,Widget A,Electronics,18.00
+P002,Widget B,Electronics,35.00
+P003,Gadget X,Accessories,120.00
+P004,Gadget Y,Accessories,8.00
+P005,Book Z,Books,5.00
+P006,,Books,3.00
+P007,Broken Item,Electronics,notanumber

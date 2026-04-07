@@ -1,0 +1,7 @@
+id,name,region,target_monthly
+S001,Alice,North,5000.00
+S002,Bob,South,4500.00
+S003,Carol,East,6000.00
+S004,Dave,West,5500.00
+S005,,North,4000.00
+S006,Frank,East,notanumber
